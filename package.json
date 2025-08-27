@@ -1,8 +1,5 @@
 {
-<<<<<<< HEAD
-  "homepage": "https://ebissamideksa.github.io/hair-oil",
-=======
->>>>>>> 52ca575fba2023eb3fe52fecfbee6ed22777361c
+  "homepage": "https://EbissaMideksa.github.io/hair-oil",
   "name": "r-landing-page",
   "private": true,
   "version": "0.0.0",
@@ -11,14 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-<<<<<<< HEAD
     "preview": "vite preview",
     "predeploy": "npm run build",
-"deploy": "gh-pages -d dist"
-
-=======
-    "preview": "vite preview"
->>>>>>> 52ca575fba2023eb3fe52fecfbee6ed22777361c
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "react": "^18.2.0",
@@ -34,10 +26,7 @@
     "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.5",
-<<<<<<< HEAD
     "gh-pages": "^6.3.0",
-=======
->>>>>>> 52ca575fba2023eb3fe52fecfbee6ed22777361c
     "vite": "^5.1.0"
   }
 }

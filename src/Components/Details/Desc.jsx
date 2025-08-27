@@ -32,7 +32,7 @@ const Desc = () => {
                 <div className="semi_shape"></div>
             </div>
             <div className="first">
-                <div cclassName="initial">
+                <div className="initial">
                 <FaFireFlameSimple className='icons'/>
                     <h3>Best Hair Cream</h3>
                     <p>Our hair cream is one of the best <br/> hair cream and it works well on everyone</p>

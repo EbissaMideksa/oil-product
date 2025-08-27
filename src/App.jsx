@@ -21,7 +21,7 @@ import Blog from './pages/Blog';
 
 function App() {
   return (
-    <Router>
+    <>
       <Navbar />
       <Routes>
         <Route
@@ -41,7 +41,7 @@ function App() {
         <Route path="/blog" element={<Blog />} />
       </Routes>
       <Footer />
-    </Router>
+    </>
   );
 }
 

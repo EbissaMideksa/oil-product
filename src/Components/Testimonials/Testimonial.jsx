@@ -33,7 +33,7 @@ const Testimonial = () => {
             </div>
             <div className="test_disc">
                 <img src={pic} alt=""/>
-                <p cclassName="talk">I recommend the argan seed oil produced by <br/>
+                <p className="talk">I recommend the argan seed oil produced by <br/>
                     healing bird to use. I have made use of it and <br/>it has helped my hair 
                     growth journey significantly.<br/>I recommend the argan seed oil produced by 
                     healing bird to use. I have made use of it and <br/>it has helped my hair 
